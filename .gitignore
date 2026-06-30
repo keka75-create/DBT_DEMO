@@ -15,3 +15,6 @@ __pycache__/
 
 # Configuration locale de DBT (ne jamais versionner vos mots de passe)
 ~/.dbt/
+
+# Variables d'environnement (mots de passe)
+.env
